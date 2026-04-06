@@ -1,0 +1,27 @@
+# secrets
+.env
+*.env
+!.env.example
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# node
+frontend/node_modules/
+frontend/.next/
+
+# local temp
+.tmp/
+.virtualenv-app-data/
+
+# editor / os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# avoid sharing copyrighted raw books/pdfs
+data/raw/books/
+data/raw/pyqs/
